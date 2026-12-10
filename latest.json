@@ -1,7 +1,7 @@
 {
-  "version": "1.2.2",
-  "url": "https://github.com/Giiiiithuuuuub/StockWidget-Releases/releases/tag/v1.2.2",
-  "installer_url": "https://github.com/Giiiiithuuuuub/StockWidget-Releases/releases/download/v1.2.2/StockWidget-Setup-1.2.2.exe",
-  "sha256": "23d15454863425275eb7b9cbe944b2d0548590526f5b205d4b14f94329780ad6",
-  "notes": "优化持仓保本成本、交易账本、费用与做T收益展示，并将 Mini 模式升级为最多6只股票的多行对齐展示及悬浮多选管理。"
+  "version": "2.1.0",
+  "url": "https://github.com/Giiiiithuuuuub/StockWidget-Releases/releases/tag/v2.1.0",
+  "installer_url": "https://github.com/Giiiiithuuuuub/StockWidget-Releases/releases/download/v2.1.0/StockWidget-Setup-2.1.0.exe",
+  "sha256": "3d103f68af67e9e23b7ae80f9c7e79453d0671bee0089606e5977ca14e378808",
+  "notes": "新增市场数据监控、分时缓存预加载、做 T 计划和今日盈亏，改善行情降级、滚动缩放与表格显示，Mini 支持最多 10 只证券。"
 }
