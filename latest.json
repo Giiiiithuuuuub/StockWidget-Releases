@@ -1,7 +1,7 @@
 {
-  "version": "2.1.0",
-  "url": "https://github.com/Giiiiithuuuuub/StockWidget-Releases/releases/tag/v2.1.0",
-  "installer_url": "https://github.com/Giiiiithuuuuub/StockWidget-Releases/releases/download/v2.1.0/StockWidget-Setup-2.1.0.exe",
-  "sha256": "3d103f68af67e9e23b7ae80f9c7e79453d0671bee0089606e5977ca14e378808",
-  "notes": "新增市场数据监控、分时缓存预加载、做 T 计划和今日盈亏，改善行情降级、滚动缩放与表格显示，Mini 支持最多 10 只证券。"
+  "version": "2.1.2",
+  "url": "https://github.com/Giiiiithuuuuub/StockWidget-Releases/releases/tag/v2.1.2",
+  "installer_url": "https://github.com/Giiiiithuuuuub/StockWidget-Releases/releases/download/v2.1.2/StockWidget-Setup-2.1.2.exe",
+  "sha256": "3e3a051322c850cb71ffcad86affd1fe6a99fccc7d5b12cd49b4068b730dd4d8",
+  "notes": "优化盘前及跨日行情，修复分时均价、日 K、MA 和旧列宽配置启动问题，支持新股短日 K、涨跌停与连板标记，并统一做 T 标记。"
 }
