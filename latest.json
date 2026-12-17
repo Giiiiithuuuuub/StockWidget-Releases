@@ -1,7 +1,7 @@
 {
-  "version": "2.1.2",
-  "url": "https://github.com/Giiiiithuuuuub/StockWidget-Releases/releases/tag/v2.1.2",
-  "installer_url": "https://github.com/Giiiiithuuuuub/StockWidget-Releases/releases/download/v2.1.2/StockWidget-Setup-2.1.2.exe",
-  "sha256": "3e3a051322c850cb71ffcad86affd1fe6a99fccc7d5b12cd49b4068b730dd4d8",
-  "notes": "优化盘前及跨日行情，修复分时均价、日 K、MA 和旧列宽配置启动问题，支持新股短日 K、涨跌停与连板标记，并统一做 T 标记。"
+    "version":  "2.1.5",
+    "url":  "https://github.com/Giiiiithuuuuub/StockWidget-Releases/releases/tag/v2.1.5",
+    "installer_url":  "https://github.com/Giiiiithuuuuub/StockWidget-Releases/releases/download/v2.1.5/StockWidget-Setup-2.1.5.exe",
+    "sha256":  "9c462a072f9ed30c197c1d282fbd96a593e7433b671462f0dce5b09087e493ff",
+    "notes":  "指数栏扩展至 17 项，支持按市场刷新、勾选和拖拽排序。显示指标菜单分类并即时生效，修复缩放时的临时横向滚动条。首次正式提供沪深市场量能分析、集合竞价与午休行情修复及主表对齐优化。"
 }
